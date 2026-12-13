@@ -1,0 +1,47 @@
+#heading-container h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 800;
+    font-style: italic;
+    font-size: clamp(160px,160px,160px);
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 1);
+	paint-order: stroke fill;
+    animation-name: fade;
+    animation-duration: 2s;
+    animation-fill-mode: backwards;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    color: var(--secondary-color);
+}
+
+#link-container {
+    animation-name: fade;
+    animation-duration: 2s;
+    animation-delay: 0.25s;
+    animation-fill-mode: backwards;
+}
+
+#tile-container {
+    animation-name: fade;
+    animation-duration: 1s;
+    animation-delay: 0.5s;
+    animation-fill-mode: backwards;
+}
+
+#content-container > section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	flex-wrap: wrap;
+}
+
+#content-container {
+    display: grid;
+    grid-template-rows: 1fr 0.1fr 0.75fr;
+}
+
+body {
+	visibility: visible !important;
+}
+
+/* Small override for button, to better fit landing page aesthetic */
+.btn {border-width: 2px; margin: 10px;}
+.btn:hover {border-color: var(--primary-background);}

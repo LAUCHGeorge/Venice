@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venedig | Kontaktformular</title>
+	<link rel="icon" type="image/png" href="../Bilder/icons/favicon-96x96.png">
+    <link rel="stylesheet" href="../CSS/style.css">
+	<link rel="stylesheet" href="../CSS/contact.css">
+</head>
+<body>
+    <header>
+        <nav id="header">
+			<div>
+				<a href="index.html">Grundfakten</a>
+				<a href="traveltipps.html">Reisetipps</a>
+				<a href="history.html">Geschichte</a>
+				<a href="multimedia.html">Multimedia</a>
+				<a href="sources.html">Quellen</a>
+				<a href="contact.html">Kontaktformular</a>	
+			</div>
+        </nav>
+		<div></div> <!--Required to push rest of page content down by the height of the header-->
+    </header>
+
+    <main>
+		<article>
+			<form action="https://www.w3schools.com/action_page.php">
+				<h1>Kontaktformular</h1>
+
+				<div class="columns">
+					<fieldset>
+						<legend>Kontaktdaten</legend>
+						<dl>
+							<dt>Name*:</dt>
+							<dd><input type="text" required name="name" placeholder="Max Musterman"></dd>
+							<dt>Email*:</dt>
+							<dd><input type="email" required name="email" placeholder="max@idk.com"></dd>
+						</dl>
+					</fieldset>
+
+					<fieldset>
+						<legend>Optionale Angaben</legend>
+						<dl>
+							<dt>Gender:</dt>
+							<dd>
+								<select name="gender">
+									<option value="none">Keine Angabe</option>
+									<option value="male">Männlich</option>
+									<option value="female">Weiblich</option>
+									<option value="idk">Divers</option>
+								</select></dd>
+							<dt>Geburtsdatum:</dt>
+							<dd><input type="date" name="birthday"></dd>
+						</dl>
+					</fieldset>
+				</div>
+				
+				<fieldset>
+					<legend>Feedback</legend>
+					<ol>
+						<li>
+							Wie zufrieden sind sie mit dieser webseite?*
+							<table>
+								<tr align="center">
+									<td>
+										<label>
+											<img src="../Bilder/icons/sentiment_very_satisfied_200dp.svg" height="35" alt="Sehr zufrieden">
+											<input type="radio" name="sentiment" value="5" required>
+										</label>
+									</td>
+									<td>
+										<label>
+											<img src="../Bilder/icons/sentiment_satisfied_200dp.svg" height="35" alt="Zufrieden">
+											<input type="radio" name="sentiment" value="4" required>
+										</label>
+									</td>
+									<td>
+										<label>
+											<img src="../Bilder/icons/sentiment_neutral_200dp.svg" height="35" alt="Neutral">
+											<input type="radio" name="sentiment" value="3" required>
+										</label>
+									</td>
+									<td>
+										<label>
+											<img src="../Bilder/icons/sentiment_dissatisfied_200dp.svg" height="35" alt="Unzufrieden">
+											<input type="radio" name="sentiment" value="2" required>
+										</label>
+									</td>
+									<td>
+										<label>
+											<img src="../Bilder/icons/sentiment_extremely_dissatisfied_200dp.svg" height="35" alt="Sehr unzufrieden">
+											<input type="radio" name="sentiment" value="1" required>
+										</label>
+									</td>
+								</tr>
+							</table>
+						</li>
+						<li>
+							Was würden sie an unserer stelle verbessern?<br>
+							<textarea name="kommentare" cols="30" rows="3"></textarea>
+						</li>
+					</ol>
+				</fieldset>
+				
+				<fieldset>
+					<legend>Fertig</legend>
+					<input type="submit" class="btn"><input type="reset" class="btn">
+				</fieldset>
+			</form>
+		</article>
+
+        
+
+    </main>
+
+    <footer id="footer">
+        <div>
+            © LAUCHGeorge | Kontakt: <a href="mailto:thisIsDefinetelyAValidEmailToContactMe@very-real-email-provider.com">E-Mail</a>
+        </div>
+    </footer>
+</body> 
+</html>

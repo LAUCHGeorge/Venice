@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital@0;1&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+	--header-height:			50px;
+	--border-width:				1px;
+	
+    --primary-color:			rgb(220,220,220);
+	--secondary-color:			rgb(250,250,250);
+
+	--primary-background:		hsl(270, 4%, 9%);
+	--secondary-background:		hsl(270, 5%, 11%);
+	--tertiary-background:		hsl(270, 5%, 7%);
+
+	--hover-highlight:			rgba(100,100,100,0.2);
+	
+	--border-color:				rgba(100,100,100,0.7);	
+
+	--font-family:				"Roboto", Arial, Helvetica, sans-serif;
+
+    color:						var(--primary-color);
+    background-color: 			var(--primary-background);
+
+	font-family:				var(--font-family);
+	font-size:					18px;
+	font-weight:				400;
+}
+
+::-moz-selection {
+  color:						var(--primary-background);
+  background:					var(--primary-color);
+}
+
+::selection {
+  color:						var(--primary-background);
+  background:					var(--primary-color);
+}
+
+@keyframes fade {
+    from						{opacity:	0;}
+    to							{opacity:	1;}
+}
+
+@keyframes scale {
+	from						{scale:		0.5;}
+	to							{scale:		1;}
+}
+
+html {
+	scroll-padding-top: calc(var(--header-height) + 10px);
+	scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+a {
+    color: var(--primary-color);
+}
+
+#backdrop {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+
+#header {
+	position: fixed;
+	left: 0px;
+	top: 0px;
+
+	width: 100%;
+	height: var(--header-height);
+	background-color: var(--secondary-background);
+	border-bottom-style: solid;
+	border-width: var(--border-width);
+	border-color: var(--border-color);
+	max-width: 100vl;
+	overflow-x: auto;
+	z-index: 69420;
+}
+
+#header div {
+	height: 100%;
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: max-content;
+	align-items: center;
+}
+
+#header div img {
+	height: 100%;
+	width: auto;
+}
+
+#header div a {
+	font-weight: bold;
+	text-align: center;
+	text-decoration: none;
+	height: 100%;
+
+	padding-left: 10px;
+	padding-right: 10px;
+
+	display: flex;
+	align-items: center;
+
+	transition: background-color 0.2s ease;
+}
+
+#header div a:hover {
+	background-color:	var(--primary-color);
+	color:				var(--primary-background)
+}
+
+#header + div {
+	left: 0px;
+	top: 0px;
+	height: var(--header-height);
+}
+
+#footer {
+	width: 100%;
+	background-color: var(--secondary-background);
+	border-top-style: solid;
+	border-width: var(--border-width);
+	border-color: var(--border-color);
+	margin-top: auto;
+}
+
+#footer div {
+	padding: 10px;
+}
+
+.info-tile {
+	backdrop-filter: blur(10px);
+	background-color: color-mix(in hsl, var(--primary-background) 75%, transparent);
+	border: solid var(--border-color) var(--border-width);
+	border-radius: 10px;
+	width: 300px;
+	height: 125px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 15px;
+	transition: scale 0.125s ease, background-color 0.2s ease;
+}
+
+.info-tile:hover {
+	scale: 1.1;
+	background-color: color-mix(in hsl, var(--primary-background) 90%, transparent);
+	border-width: 2px;
+	border-color: color-mix(in hsl, var(--primary-color) 75%, transparent);
+}
+
+.info-tile * {
+	margin: 0;
+	cursor: default;
+}
+
+.info-tile > div {
+	backdrop-filter: blur(10px);
+	background-color: color-mix(in hsl, var(--primary-background) 69%, transparent);
+	border: var(--border-width) var(--border-color) solid;
+	border-radius: 5px;
+	width: 270px;
+	height: 95px;
+	display: grid;
+	grid-template-columns: 1fr 2fr;
+}
+
+.info-tile > div > img {
+	width: 100%;
+    height: 100%;
+	display: block;
+	align-self: center;
+	overflow: hidden;
+	transform: scale(0.7);
+}
+
+.info-tile > div > div {
+	display: grid;
+	grid-template-rows: 1fr 1fr;
+}
+
+.info-tile > div > div > h2 {
+	align-self: end;
+	font-size: 25px;
+}
+
+.info-tile > div > div > p {
+	align-self: normal;
+}
+
+.btn {
+	display: inline-block;
+	height: fit-content;
+	background-color: var(--primary-background);
+	border: var(--border-width) var(--border-color) solid;
+	border-radius: 5px;
+	text-decoration: none;
+	margin: 5px;
+	padding: 10px;
+    backdrop-filter: blur(100px);
+	transition: background-color 0.2s ease, box-shadow 0.2s ease, scale 0.15s ease;
+	font-family: var(--font-family);
+	font-weight: 450;
+	font-size: 18px;
+	cursor: pointer;
+	min-width: 110px;
+	text-align: center;
+}
+
+.btn:hover {
+	background-color:	var(--primary-color);
+	color:				var(--primary-background);
+}
+
+.columns {
+	display: grid;
+	grid-template-columns: 50% 50%;
+	grid-template-rows: 1;
+}
+
+.index {
+	position: fixed;
+	right:	15px;
+	top:	calc(var(--header-height) + 15px);
+	line-height: 28.5px;
+	border: var(--border-width) var(--border-color) solid;
+	border-radius: 4px;
+	background-color: var(--secondary-background);
+	max-height: 85vh;
+	overflow-y: auto;
+}
+
+.index li {
+	border-bottom: var(--border-width) var(--border-color) solid;
+	padding-right: 15px;
+}
+
+.index > a {
+	display: block;
+	padding: 7px;
+	font-weight: bold;
+	font-size: 27px;
+	text-decoration: none;
+	border-bottom: var(--border-width) var(--border-color) solid;
+	border-left: none;
+	text-align: center;
+}
+
+.index > a:hover {
+	background-color: var(--hover-highlight);
+}
+
+.index ol,
+.index ul {
+	margin-top:				0px;
+	margin-bottom:			0px;
+}
+
+.index li > a {
+	width: 100%;
+	text-decoration: none;
+	display: inline-block;
+}
+
+.index figcaption > a {
+	display: inline-block;
+	padding: 5px;
+	padding-left: 10px;
+	margin: 20px;
+	margin-left: 0px;
+	margin-bottom: 5px;
+	font-weight: bold;
+	font-size: 25px;
+	text-decoration: none;
+	border: var(--border-width) var(--border-color) solid;
+	border-left: none;
+}
+
+.index figcaption > a:hover {
+	background-color: var(--hover-highlight);
+}
+
+.index li:hover {
+	background-color: var(--hover-highlight);
+}
+
+.show-on-hover	{
+	opacity:		0.1;
+	transition: 	opacity 0.25s ease;
+}
+
+.show-on-hover:hover {
+	opacity: 		1;
+}
+
+@media screen and (max-width: 1400px) {
+    .index {
+        display: none !important; 
+    }
+}
+
+@media screen and (max-width: 1800px) {
+    .index {
+        opacity: 0.1;
+		transition: 	opacity 0.25s ease;
+    }
+
+	.index:hover {
+		opacity: 1;
+	}
+}

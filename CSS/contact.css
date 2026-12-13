@@ -1,0 +1,63 @@
+article {
+	padding: 20px;
+	line-height: 28.5px;
+	width: 1000px;
+}
+
+main {
+	display: flex;
+	justify-content: center;
+}
+
+form {
+	width: 90%;
+}
+
+fieldset {
+	background-color: var(--secondary-background);
+	border-color: var(--border-color);
+	border-width: var(--border-width);
+	border-radius: 5px;
+	margin: 10px;
+}
+
+input {
+	background-color: var(--primary-background);
+	border-style: solid;
+	border-width: var(--border-width);
+	border-color: var(--border-color);
+	height: 30px;
+	border-radius: 5px;
+	color: var(--primary-color);
+	accent-color: var(--primary-color);
+}
+
+textarea {
+	background-color: var(--primary-background);
+	border-style: solid;
+	border-width: var(--border-width);
+	border-color: var(--border-color);
+	height: 150px;
+	width: 90%;
+	border-radius: 5px;
+	color: var(--primary-color);
+	resize: none;
+	accent-color: var(--primary-color);
+}
+
+label {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+select {
+	background-color: var(--primary-background);
+	border-style: solid;
+	border-width: var(--border-width);
+	border-color: var(--border-color);
+	height: 30px;
+	border-radius: 5px;
+	color: var(--primary-color);
+	accent-color: var(--primary-color);
+}

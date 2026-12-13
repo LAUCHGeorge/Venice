@@ -1,0 +1,14 @@
+main {
+	display: flex;
+	justify-content: center;
+}
+
+article {
+	padding: 20px;
+	line-height: 28.5px;
+	width: 800px;
+}
+
+h1 {
+	text-align: center;
+}

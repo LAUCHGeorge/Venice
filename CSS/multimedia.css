@@ -1,0 +1,94 @@
+h1 {
+	text-align: center;
+	font-weight: 800px;
+	font-size: 40px;
+	letter-spacing: 0.05em;
+	margin-bottom: 0px;
+}
+
+.media-holder {
+	width: 100%;
+	border-top:		solid;
+	border-bottom: 	solid;
+	border-color: var(--border-color);
+	border-width: var(--border-width);
+	background-color: var(--tertiary-background);
+	margin-top: 20px;
+	margin-bottom: 100px;
+}
+
+.media-holder > h2 {
+	text-align: center;
+	font-size: 30px;
+	letter-spacing: 0.28em;
+	text-decoration: underline;
+	margin-top: 10px;
+	margin-bottom: 0px;
+}
+
+.media-holder > div {
+	display: grid;
+	grid-template-columns:	repeat(auto-fit, minmax(100px, 600px));
+	grid-auto-rows: 		minmax(50px, 420px);
+	justify-content: center;
+	justify-items: center;
+	align-items: center;
+	width: 100%;
+	gap: 0px;
+}
+
+.media-holder figure > div {
+	padding: 5px;
+	margin: 0px;
+	min-height: 70px;
+}
+
+.media-holder figcaption {
+	text-align: start;
+	font-weight: 620;
+	font-size: 19px;
+	line-height: 1.2em;
+	min-height: 2.4em;
+}
+
+.media-holder span,
+.media-holder a {
+	font-size: 16px;
+	font-weight: 450;
+	text-decoration: none;
+	color: var(--border-color);
+}
+
+.media-holder figure {
+	background-color: var(--secondary-background);
+	border: var(--border-width) var(--border-color) solid;
+	border-bottom-left-radius: 5px;
+	border-bottom-right-radius: 5px;
+	/* aspect-ratio: 16 / 10; */
+	width: 90%;
+	margin: 0px;
+	transition: background-color 0.5s ease;
+	cursor: default;
+}
+
+.media-holder figure:hover {
+	background-color: var(--primary-color);
+	color: var(--primary-background);
+}
+
+.media-holder iframe,
+.media-holder img,
+.media-holder video {
+	aspect-ratio: 16 / 9;
+	width: 100%;
+}
+
+.media-holder audio { /* Pretty much all of this styling is only relevant to firefox / gecko based browsers, as chromium based browsers seemingly do not respect it at all */
+	border-bottom: var(--border-width) var(--border-color) solid;
+	background-color: var(--tertiary-background);
+	border-radius: 0px;
+	box-shadow: none;
+	width: 100%;
+	/* This filter enables me to get rid of the unfitting blue accents of the audio player */
+	filter: saturate(0);
+}

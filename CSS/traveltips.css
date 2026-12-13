@@ -1,0 +1,89 @@
+main {
+	display: flex;
+	justify-content: center;
+}
+
+article {
+	padding: 20px;
+	line-height: 28.5px;
+	width: 1100px;
+}
+
+h1 {
+	text-decoration: solid underline;
+	text-align: center;
+	font-weight: 800px;
+	font-size: 40px;
+	letter-spacing: 0.05em;
+}
+
+h2 {
+	margin: 0;
+}
+
+article > section > h2 {
+	text-align: center;
+}
+
+section > section {
+	overflow: auto;
+	padding: 10px;
+	margin-top: 15px;
+	margin-bottom: 15px;
+	background-color: var(--tertiary-background);
+	border: solid var(--border-width) var(--border-color);
+	border-radius: 5px;
+	transition: all ease 0.2s;
+}
+
+section > section:hover {
+	border-color: var(--primary-color);
+}
+
+section > section > h2 {
+	text-decoration: solid underline;
+}
+
+section > section > img {
+	margin-top: 20px;
+	border: solid 2px var(--border-color);
+	border-radius: 5px;
+	transition: all ease 0.2s;
+}
+
+section > section:hover > img {
+	border-color: var(--primary-color);
+}
+
+section > section:nth-child(odd) > img {
+	float: right;
+	margin-left: 10px;
+}
+
+section > section:nth-child(even) > img {
+	float: left;
+	margin-right: 10px;
+}
+
+#section-2 > div {
+	display: flex;
+	justify-content: center;
+}
+
+#section-2 > div > table {
+	border: solid var(--border-width) var(--border-color);
+	border-radius: 5px;
+	background-color: var(--tertiary-background);
+	transition: all ease 0.2s;
+}
+
+#section-2 > div > table:hover {
+	border-color: var(--primary-color);
+}
+
+@media screen and (max-width: 1150px) {
+    /* section-2 makes the entire page not scale at all on lower resolutions */
+	#section-2 {
+		display: none;
+	}
+}
