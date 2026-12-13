@@ -5,29 +5,29 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Venedig | Grundfakten</title>
-    <link rel="stylesheet" href="../CSS/style.css" />
-    <link rel="stylesheet" href="../CSS/landing_page.css" />
-	<link rel="icon" type="image/png" href="../Bilder/icons/favicon-96x96.png">
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/landing_page.css" />
+	<link rel="icon" type="image/png" href="./Bilder/icons/favicon-96x96.png">
 </head>
 <body style="visibility: hidden;"> <!-- This gets set to visible via css, and makes sure that the website only displays after CSS is already loaded. On gecko based browsers (e.g. firefox), CSS for this page specifically takes a rather long time to load. This seems to happen because parts of the video somehow get loaded before the CSS does. (issue is resolved when removing video tags, but isn't resolved even when setting preload to none).-->
     <header>
         <nav id="header">
             <div>
                 <a href="index.html">Grundfakten</a>
-                <a href="traveltipps.html">Reisetipps</a>
-                <a href="history.html">Geschichte</a>
-                <a href="multimedia.html">Multimedia</a>
-                <a href="sources.html">Quellen</a>
-                <a href="contact.html">Kontaktformular</a>
+                <a href="./HTML/traveltipps.html">Reisetipps</a>
+                <a href="./HTML/history.html">Geschichte</a>
+                <a href="./HTML/multimedia.html">Multimedia</a>
+                <a href="./HTML/sources.html">Quellen</a>
+                <a href="./HTML/contact.html">Kontaktformular</a>
             </div>
         </nav>
         <div></div>
         <!--Required to push rest of page content down by the height of the header-->
     </header>
     <main>
-        <video autoplay loop id="backdrop" disablePictureInPicture poster="../Video/venice_frame1.jpg">
-            <source src="../Video/venice_av1_2000k-3000k_1080p_30fps.webm" type="video/webm" />
-            <source src="../Video/venice_h264_2000k-3000k_1080p_30fps.mp4" type="video/mp4" />
+        <video autoplay loop id="backdrop" disablePictureInPicture poster="./Video/venice_frame1.jpg">
+            <source src="./Video/venice_av1_2000k-3000k_1080p_30fps.webm" type="video/webm" />
+            <source src="./Video/venice_h264_2000k-3000k_1080p_30fps.mp4" type="video/mp4" />
         </video>
 
         <div id="content-container">
@@ -43,7 +43,7 @@
             <section id="tile-container">
                 <div class="info-tile">
                     <div>
-                        <img src="../Bilder/icons/flag_2_200dp.svg" />
+                        <img src="./Bilder/icons/flag_2_200dp.svg" />
                         <div>
                             <h2>Staat</h2>
                             <p>Italienische Republik</p>
@@ -52,7 +52,7 @@
                 </div>
                 <div class="info-tile">
                     <div>
-                        <img src="../Bilder/icons/landscape_200dp.svg" />
+                        <img src="./Bilder/icons/landscape_200dp.svg" />
                         <div>
                             <h2>Fläche</h2>
                             <p>414,573211 km²</p>
@@ -61,7 +61,7 @@
                 </div>
                 <div class="info-tile">
                     <div>
-                        <img src="../Bilder/icons/groups_200dp.svg" />
+                        <img src="./Bilder/icons/groups_200dp.svg" />
                         <div>
                             <h2>Einwohner</h2>
                             <p>249.466</p>
@@ -70,7 +70,7 @@
                 </div>
                 <div class="info-tile">
                     <div>
-                        <img src="../Bilder/icons/mail_200dp.svg" />
+                        <img src="./Bilder/icons/mail_200dp.svg" />
                         <div>
                             <h2>Postleitzahl</h2>
                             <p>30100</p>
